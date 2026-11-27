@@ -153,8 +153,8 @@ O código do novo livro é o próximo da sequência. A criação usa `runTransac
 ### Busca com normalização
 Termos e campos passam por `normalize("NFD")` e remoção de diacríticos, de modo que "cortico" encontra "O Cortiço". Há busca em todos os campos ou em um campo específico.
 
-### Pix "copia e cola" gerado no navegador
-O payload segue o padrão **BR Code (EMV)**: campos montados em formato **TLV** (identificador, tamanho e valor) e fechados com o checksum **CRC16-CCITT**. O mesmo payload alimenta o QR Code e o campo de cópia. O pagamento é feito direto no app do banco do doador, sem passar pelo site.
+### Pix via email,
+O pagamento é feito direto no app do banco do doador, sem passar pelo site.
 
 ### Compressão de imagens no cliente
 O upload de capas e da imagem do portal usa `FileReader` e `<canvas>`: a imagem é recortada na proporção desejada (400×600 para capas, 600×800 para o portal), e a qualidade JPEG é reduzida em passos até caber no limite de tamanho.
