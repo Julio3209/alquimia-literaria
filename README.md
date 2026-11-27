@@ -12,8 +12,6 @@ Biblioteca digital gratuita: explore o acervo, leia no navegador, baixe os livro
 
 🔗 **Acesse o site:** https://alquimialit3vbb.web.app/
 
-![Página inicial da Alquimia Literária](docs/img/01-home.png)
-
 ---
 
 ## Sumário
@@ -183,20 +181,6 @@ Livros com arquivo PDF são exibidos em um `<iframe>` no próprio leitor, com li
 - Carregamento: fontes com `preload`, imagens com `loading="lazy"` e `decoding="async"`.
 - Retorno ao usuário por *toasts* de sucesso e erro, esqueletos de carregamento e estados vazios.
 
-## 🖼️ Capturas de tela
-
-| Acervo e filtros | Detalhes do livro |
-|---|---|
-| ![Acervo](docs/img/02-acervo.png) | ![Detalhes do livro](docs/img/03-livro.png) |
-
-| Leitor digital | Login e cadastro |
-|---|---|
-| ![Leitor](docs/img/04-leitor.png) | ![Login](docs/img/05-login.png) |
-
-| Doações via Pix | Painel administrativo |
-|---|---|
-| ![Doações](docs/img/06-doacoes.png) | ![Administração](docs/img/07-admin.png) |
-
 ## 💡 Desafios e aprendizados
 
 - **Regras de segurança do Firestore** foram o maior desafio: definir quem lê e escreve cada coleção, impedir elevação de privilégio, validar dados no próprio banco e entender que a interface não é uma barreira de segurança, apenas conveniência.
@@ -228,5 +212,5 @@ Projeto desenvolvido em equipe:
 ### Observações
 
 - Projeto **sem fins lucrativos**, feito para fins acadêmicos.
-- Capas e arquivos dos livros são carregados de links externos e pertencem aos seus respectivos titulares.
+- Capas e arquivos dos livros são carregados de links externos e pertencem ao domínio público.
 - Este repositório apresenta o projeto (descrição técnica, arquitetura e capturas de tela). O código-fonte não está disponível publicamente.
